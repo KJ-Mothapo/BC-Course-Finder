@@ -1,0 +1,137 @@
+# BC CourseFinder
+
+BC CourseFinder is a web-based application designed to help prospective students explore and discover courses offered by different higher education institutions. The platform provides course recommendations based on user interests and allows administrators to manage and analyze user interactions.
+
+## Project Overview
+
+The application was developed as a group project for academic purposes and demonstrates the use of modern web development technologies, API integration, and responsive design principles.
+
+## Features
+
+- Course recommendation system
+- Search and browse available courses
+- AI-powered course guidance
+- Admin dashboard for analytics
+- Responsive user interface
+- Real-time interaction with a backend API
+- User inquiry tracking and reporting
+
+## Technologies Used
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+- Python
+- Flask
+- Flask-CORS
+
+### External Services
+- Google Gemini API
+- Firebase Hosting
+- Render
+
+## Project Structure
+
+```text
+BC-CourseFinder/
+│
+├── frontend/
+│   ├── index.html
+│   ├── admin.html
+│   ├── style.css
+│   └── script.js
+│
+├── backend/
+│   ├── app.py
+│   ├── requirements.txt
+│   └── data.json
+│
+└── README.md
+```
+
+## Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/bc-coursefinder.git
+```
+
+### Navigate to the Backend Folder
+
+```bash
+cd backend
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the Application
+
+```bash
+python app.py
+```
+
+The backend server will start on:
+
+```text
+http://localhost:5000
+```
+
+Open the frontend files in your browser or deploy them using Firebase Hosting.
+
+## Deployment
+
+### Backend
+The Flask API is deployed using Render.
+
+### Frontend
+The frontend is deployed using Firebase Hosting.
+
+## API Endpoints
+
+### Submit User Query
+
+```http
+POST /ask
+```
+
+### View Admin Analytics
+
+```http
+GET /admin
+```
+
+## Educational Purpose
+
+This project was developed as part of an academic assessment to demonstrate:
+
+- Full-stack web development
+- REST API development
+- Third-party API integration
+- Responsive web design
+- Data collection and analytics
+- Cloud deployment
+
+## Group Project
+
+This application was developed as a collaborative group project. Team members contributed to various aspects of the project, including:
+
+- Frontend development
+- Backend development
+- API integration
+- Testing and debugging
+- Documentation
+- Deployment
+
+
+
+## License
+
+This project was created for educational purposes and is not intended for commercial use.
