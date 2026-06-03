@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+<h1>BC CourseFinder Admin Dashboard</h1>
+
+<p id="total"></p>
+
+<h3>Top Topics:</h3>
+<ul id="topics"></ul>
+
+<script>
+fetch("https://your-backend-url.onrender.com/admin")
+.then(res => res.json())
+.then(data => {
+
+    document.getElementById("total").innerText =
+        "Total Questions: " + data.stats.total_questions;
+
+    let topics = data.stats.common_topics;
+    let list = document.getElementById("topics");
+
+    for (let key in topics) {
+        let li = document.createElement("li");
+        li.innerText = key + " (" + topics[key] + ")";
+        list.appendChild(li);
+    }
+
+});
+</script>
+
+</body>
+</html>
